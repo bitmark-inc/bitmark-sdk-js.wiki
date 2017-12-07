@@ -42,13 +42,15 @@ The registrant can determine the accessibility of an asset, either `public` or `
 We'll explain the concept `issuer` and `owner` in later sections.
 
 To create an asset:
-```
+```javascript
 var Asset = bitmarkSDK.Asset;
 
+// describe the asset
 asset = new Asset()
           .setName("Bitmark SDK tutorial")
           .setMetadata({'author': 'Bitmark SDK developers', 'date': '2017-11-15'});
 
+// load the asset file from specified path and assign the accessibility
 asset.loadFromFilePath('readme.txt', 'public').then(...);
 ```
 
