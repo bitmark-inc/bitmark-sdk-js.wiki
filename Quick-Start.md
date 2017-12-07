@@ -101,7 +101,7 @@ The one who issues bitmarks is called as `issuer`, is the first owner of a bitma
 To transfer the bitmark, specify **bitmark ID** and **receiver's account**.
 
 ```
-alice.transfer(bitmarks[0].id, bob);
+alice.transfer(result['bitmarks'][0].id, bob);
 ```
 
 After the transfer transaction is confirmed, the current owner of the first bitmark becomes Bob.
