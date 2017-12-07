@@ -30,11 +30,6 @@ The record describes the open information related to an asset: `name` and `metad
 ### asset file
 The registrant can determine the accessibility of an asset, either `public` or `private`. The following table describes the differences.
 
-| accessibility | public    | private                                  |
-|---------------|-----------|------------------------------------------|
-| encryption    | NO        | YES                                      |
-| access right  | every one | the issuer and the current bitmark owner |
-
 | accessibility | encryption | access right                             |
 |---------------|------------|------------------------------------------|
 | public        | YES        | every one                                |
