@@ -68,38 +68,23 @@ The result looks like this:
 
 ```
 {
-    "bitmarks": [
-        {
-            "owner": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog",
-            "asset_id": "b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f",
-            "id": "e063ebfd7fef952ae15de69fd055e44c51718c9db5bc7e24428f0a2adc60cfa9",
-            "issuer": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog"
-        },
-        {
-            "owner": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog",
-            "asset_id": "b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f",
-            "id": "54017ad06ee2dd69564ac39ed1515ac604f2748da8a4d6b95c5451b4bd57e7f4",
-            "issuer": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog"
-        },
-        {
-            "owner": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog",
-            "asset_id": "b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f",
-            "id": "b09ee9bef5772ee6eb3f6418a0d8d9cc456ad351a479d58a6ec5e366ad10d404",
-            "issuer": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog"
-        }
-    ],
-    "assets": [
-        {
-            "id": "b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f",
-            "name": "test file",
-            "fingerprint": "01e6f433eb09252d83f3ba06a9074933ed559cbea96da306edb44ada01a38be47b82b3f4ac0153723951175a7a2dd766c5be6523c08f61a84395aa5b12c984efef",
-            "metadata": {
-                "date": "2017-12-06",
-                "target": "issue"
-            },
-            "registrant": "e1pFRPqPhY2gpgJTpCiwXDnVeouY9EjHY6STtKwdN6Z4bp4sog",
-        }
-    ]
+  asset: {
+    fingerprint: '019cc1ecc18a31d4b9bddb7389ef2517992a64cc3eb51b1652feaf88daa12a8b00cc417612fb3a518747f888ce11e6681decd9c7bd67c6608b42625c16130a6cf4',
+    name: 'Bitmark sdk documentation',
+    metadata: 'author\u0000bitmark developers',
+    registrant: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
+    signature: 'd2d8f483bcdd79ea325e951edede90837751a0dea62c8dece00a69d1648875c3432eb56773d64fed3058f1ec7a69dd27117b1545526c2c72e5b1d9791b38340a',
+    id: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058' },
+  issues: [
+    {
+        owner: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
+        signature: 'd0834a4ca0331811802bf388847a063285d03d5562bdad08efb8655b368cbf0ac953bfb8cd598052712dd967403d77771ae2334c2f492de8389be8541fa99906',
+        asset: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058',
+        nonce: 8369826061097596,
+        id: '93cdab0e39330114a002161603544b2b054ee1cdc3bec77eeb2432fa5ba69813'
+    },
+    ...
+  ]
 }
 ```
 
