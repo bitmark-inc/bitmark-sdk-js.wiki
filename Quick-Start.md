@@ -74,7 +74,8 @@ The result looks like this:
     metadata: 'author\u0000bitmark developers',
     registrant: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
     signature: 'd2d8f483bcdd79ea325e951edede90837751a0dea62c8dece00a69d1648875c3432eb56773d64fed3058f1ec7a69dd27117b1545526c2c72e5b1d9791b38340a',
-    id: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058' },
+    id: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058'
+  },
   issues: [
     {
         owner: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
