@@ -35,6 +35,11 @@ The registrant can determine the accessibility of an asset, either `public` or `
 | encryption    | NO        | YES                                      |
 | access right  | every one | the issuer and the current bitmark owner |
 
+| accessibility | encryption | access right                             |
+|---------------|------------|------------------------------------------|
+| public        | YES        | every one                                |
+| private       | NO         | the issuer and the current bitmark owner |
+
 We'll explain the concept `issuer` and `owner` in later sections.
 
 To create an asset:
