@@ -24,7 +24,9 @@ var bob = new Account();
 ## Create an asset
 An asset in the Bitmark system is composed of the record registered in the Bitmark blockchain and the actual file content on the internet, which is also hosted by Bitmark Inc.
 
-![asset](https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Digital%20Asset.png)
+<p align="center">
+  <img width="640" src="https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Digital%20Asset%20(1).png">
+</p>
 
 ### asset record
 The record describes the open information related to an asset: `name` and `metadata`. Each asset record can be uniquely identified by the asset ID, which is derived from the fingerprint of the file by [SHA3-512 hash](https://en.wikipedia.org/wiki/SHA-3). As a means for avoiding data duplication and thereby minimizing blockchain size, an asset can only be registered once in the Bitmark blockchain. The account who successfully registers an asset in the blockchain is called as `registrant`.
@@ -103,7 +105,10 @@ The result looks like this:
 
 The one who issues bitmarks is called as `issuer`, is the first owner of a bitmark. The issuer can issue multiple bitmarks for the same asset, thereby creating different properties from the same digital object, which could be seen like limited editions. In this example, there at most 3 different people who can own the property right to this asset, but currently they all belong to Alice.
 
-![issue](https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Issue%20Bitmark.png)
+<p align="center">
+  <img width="640" src="https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Issue%20Bitmark%20(1).png">
+</p>
+
 
 ## Transfer a bitmark
 
@@ -115,7 +120,10 @@ alice.transfer(bitmarks[0].id, bob);
 
 After the transfer transaction is confirmed, the current owner of the first bitmark becomes Bob.
 
-![transfer](https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Transfer%20Bitmark.png)
+<p align="center">
+  <img width="640" src="https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Transfer%20Bitmark%20(1).png">
+</p>
+
 
 ## Download an asset file
 
