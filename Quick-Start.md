@@ -54,7 +54,7 @@ asset.loadFromFilePath('readme.txt', 'public').then(...);
 alice.issue(asset, 1).then(...);
 ```
 
-## Transfer bitmark
+## Transfer a bitmark
 
 ```
 alice.transfer(bitmarkId, bob.getAcccountNumber().toString());
