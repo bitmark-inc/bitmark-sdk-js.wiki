@@ -1,4 +1,4 @@
 # Overview
-[[Quick start]]
+[[Quick Start]]
 
 [[Error Handling]]
