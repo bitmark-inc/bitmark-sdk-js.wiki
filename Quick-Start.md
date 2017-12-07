@@ -54,7 +54,7 @@ asset.loadFromFilePath('readme.txt', 'public').then(...);
 
 ## Issue bitmarks
 
-For Alice to issue bitmarks for an asset, specify the asset and the number of bitmarks:
+For Alice to issue bitmarks for an asset, specify the **asset** and **quantity**, i.e., the number of bitmarks:
 
 ```
 alice.issue(asset, 3)
