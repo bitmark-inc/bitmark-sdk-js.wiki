@@ -3,20 +3,20 @@ This guide will walk you through the basics of interacting with Bitmark blockcha
 ## Create an account
 Within the Bitmark system, an account represents any entity capable of creating and owning property, whether individuals, institutions, or organizations. To create an account:
 
-```
+```javascript
 var Account = bitmarkSDK.Account;
 var account = new Account();
 ```
 
 New accounts will be created in `testnet` by default, so the related operations will be recorded in an alternative Bitmark blockchain which is designed for testing. To create an account in the actual chain, switch `network` to `livenet`:
 
-```
+```javascript
 var account = new Account('livenet');
 ```
 
 Here we create two accounts for Alice and Bob for the usage examples:
 
-```
+```javascript
 var alice = new Account();
 var bob = new Account();
 ```
@@ -58,40 +58,11 @@ asset.loadFromFilePath('readme.txt', 'public').then(...);
 
 For Alice to issue bitmarks for an asset, specify the **asset** and **quantity**, i.e., the number of bitmarks:
 
-```
-alice.issue(asset, 3)
-  .then(function(result) {
-    ...
-  }
-);
+```javascript
+alice.issue(asset, 3).then(...});
 ```
 
-The result looks like this:
-
-```
-{
-  asset: {
-    fingerprint: '019cc1ecc18a31d4b9bddb7389ef2517992a64cc3eb51b1652feaf88daa12a8b00cc417612fb3a518747f888ce11e6681decd9c7bd67c6608b42625c16130a6cf4',
-    name: 'Bitmark sdk documentation',
-    metadata: 'author\u0000bitmark developers',
-    registrant: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
-    signature: 'd2d8f483bcdd79ea325e951edede90837751a0dea62c8dece00a69d1648875c3432eb56773d64fed3058f1ec7a69dd27117b1545526c2c72e5b1d9791b38340a',
-    id: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058'
-  },
-  issues: [
-    {
-        owner: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
-        signature: 'd0834a4ca0331811802bf388847a063285d03d5562bdad08efb8655b368cbf0ac953bfb8cd598052712dd967403d77771ae2334c2f492de8389be8541fa99906',
-        asset: '1a9dbfd1d9371c3d3d7cbc5f6f260555fd3b85572ec6378cbd9d66d24c195eb90956a8077db06be7c3d55db6865d5da981defaff86ad7bed9021bbdffc84a058',
-        nonce: 8369826061097596,
-        id: '93cdab0e39330114a002161603544b2b054ee1cdc3bec77eeb2432fa5ba69813'
-    },
-    ...
-  ]
-}
-```
-
-The one who issues bitmarks is called as `issuer`, is the first owner of a bitmark. The issuer can issue multiple bitmarks for the same asset, thereby creating different properties from the same digital object, which could be seen like limited editions. In this example, there at most 3 different people who can own the property right to this asset, but currently they all belong to Alice.
+The one who issues bitmarks is called as `issuer`, also the first owner of a bitmark. The issuer can issue multiple bitmarks for the same asset, thereby creating different properties from the same digital object, which could be seen like limited editions. In this example, there are at most 3 different people who can own the property right to the asset, but currently they all belong to Alice.
 
 <p align="center">
   <img width="640" src="https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/Issue%20Bitmark%20(1).png">
@@ -102,9 +73,10 @@ The one who issues bitmarks is called as `issuer`, is the first owner of a bitma
 
 To transfer the bitmark, specify **bitmark ID** and **receiver's account**.
 
-```
+```javascript
 var bitmarkId = result['bitmarks'][0]['id'];
-alice.transfer(bitmarkId, bob);
+var accountNo = bob.getAccountNumber().toString();
+alice.transfer(bitmarkId, accountNo);
 ```
 
 After the transfer transaction is confirmed, the current owner of the first bitmark becomes Bob.
@@ -118,6 +90,6 @@ After the transfer transaction is confirmed, the current owner of the first bitm
 
 Use **bitmark ID** to download an asset file.
 
-```
+```javascript
 alice.downloadAsset(bitmarkId).then(...);
 ```
