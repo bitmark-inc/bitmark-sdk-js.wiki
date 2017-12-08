@@ -29,10 +29,10 @@ var issues = await account.issue(assetId, 10);
 ## Issue more bitmarks
 
 - via asset ID [recommended]
-```javascript
-var assetId = 'b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f';
-var issues = await account.issue(assetId, 10);
-```
+  ```javascript
+  var assetId = 'b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f';
+  var issues = await account.issue(assetId, 10);
+  ```
 
 - via asset file
 
