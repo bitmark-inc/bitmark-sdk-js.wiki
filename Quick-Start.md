@@ -29,7 +29,7 @@ An asset in the Bitmark system is composed of the record registered in the Bitma
 </p>
 
 ### asset record
-The record describes the open information related to an asset: `name` and `metadata`. Each asset record can be uniquely identified by the asset ID, which is derived from the fingerprint of the file by [SHA3-512 hash](https://en.wikipedia.org/wiki/SHA-3). As a means for avoiding data duplication and thereby minimizing blockchain size, an asset can only be registered once in the Bitmark blockchain. The account who successfully registers an asset in the blockchain is called as `registrant`.
+The record describes the open information related to an asset: `name` and `metadata`. Each asset record can be uniquely identified by the asset ID, which is derived from the fingerprint of the file by [SHA3-512 hash](https://en.wikipedia.org/wiki/SHA-3). As a means for avoiding data duplication and thereby minimizing blockchain size, **an asset can only be registered once in the Bitmark blockchain**. The account who successfully registers an asset in the blockchain is called as `registrant`.
 
 ### asset file
 The registrant can determine the accessibility of an asset, either `public` or `private`. The following table describes the differences.
