@@ -60,3 +60,5 @@ var issues = await account.issue(assetId, 10);
   ```
 
 ## Issue more than 100 bitmarks at a time
+
+## Transfer a bitmark
