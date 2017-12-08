@@ -8,7 +8,7 @@ var Account = bitmarkSDK.Account;
 var account = new Account();
 ```
 
-New accounts will be created in `testnet` by default, so the related operations will be recorded in an alternative Bitmark blockchain which is designed for testing. To create an account in the actual chain, specify the network:
+New accounts will be created in `testnet` by default, so the related operations will be recorded in an alternative Bitmark blockchain which is designed for testing. To create an account in the actual chain, switch `network` to `livenet`:
 
 ```
 var account = new Account('livenet');
