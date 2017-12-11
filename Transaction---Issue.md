@@ -78,7 +78,7 @@ async function issueMyTutorial() {
   ```
 
 ## Issue more than 100 bitmarks at a time
-
+The quantity limit for issue function is 100. To issue more at once:
 
 ```javascript
 ```
