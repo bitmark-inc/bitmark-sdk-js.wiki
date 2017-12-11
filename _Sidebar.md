@@ -6,5 +6,5 @@
 # Examples
 [[Account]]
 
-[[Transaction]]
+[[Issue]]
 
