@@ -3,8 +3,10 @@
 
 [[Error Handling]]
 
-# Examples
+# Example
 [[Account]]
 
 [[Issue]]
+
+[[Transfer]]
 
