@@ -5,7 +5,7 @@
 - `accountNumber` (required): the account number representing of the account receiving the bitmark
 
 ### Response
-transfer records
+transfer record
 
 #### Object Data Members
 
