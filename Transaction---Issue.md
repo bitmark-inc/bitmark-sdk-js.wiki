@@ -16,19 +16,6 @@ _issue_
   - `nonce`: counter value that distinguishes between different issuances for the same asset value
   - `id`: bitmark ID
 
-#### Example
-```javascript
-{
-  issues: [{
-    owner: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
-    signature: '4128e788a24becc90b893fa72996085b8b1347e990b5e741bc8a44f97c8de1fd5961e1348ef9153c1a90651c2ca8c0211817b2cbb409c6fe03edbbf653451007',
-    asset: 'b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f',
-    nonce: 3394927100101634,
-    id: '53dd09feaa190989c8274ae5dc7fbc3d6b590a023e8d38c2d58eb92b161577b0'
-  }]
-}
-```
-
 ## Issue bitmarks for the first time
 
 ```javascript
