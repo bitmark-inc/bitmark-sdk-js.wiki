@@ -1,4 +1,4 @@
-## account.issue
+## `account.issue`
 
 ### Parameters
 - `asset` (required): `bitmarkSDK.Asset` or asset ID
