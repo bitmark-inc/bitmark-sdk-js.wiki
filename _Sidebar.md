@@ -6,9 +6,9 @@
 # Example
 [[Account]]
 
-[[Issue]]
+[[Transaction - Issue]]
 
-[[Transfer]]
+[[Transaction - Transfer]]
 
 [[Asset Access]]
 
