@@ -8,21 +8,25 @@
 An array of issuance records.
 
 #### Object Data Members
-- `owner`: the account number representing of the account issuing the bitmark
-- `signature`: signed hash for the issuance record
-- `asset`: asset ID
-- `nonce`: counter value that distinguishes between different issuances for the same asset value
+
+_issue_
+  - `owner`: the account number representing of the account issuing the bitmark
+  - `signature`: signed hash for the issuance record
+  - `asset`: asset ID
+  - `nonce`: counter value that distinguishes between different issuances for the same asset value
+  - `id`: bitmark ID
 
 #### Example
 ```javascript
-[
-  {
+{
+  issues: [{
     owner: 'f9eYfz8Wci2PjHkbbSnAg36fLWEm9Er9pLccWsh7mJHrsqG7dU',
-    signature: 'f01db74c3d6b4a936360ad3e8a5221f373f1295491b730c0ceced93537808e5ea15400af40f5ab17e01981961885f93a33fc8f53c7638a9448d0d2aaa7777809',
-    asset: '846d99cb1d6f0dbfa1a78ddf316f81c6ec8bf57b27ee4d74f5a732f731b6c7d99c4a1a170526572966cc9b086bdfeb1ed29b95a8f1842f7cab9cadd97e2d5da9',
-    nonce: 307624921111064
-  }
-]
+    signature: '4128e788a24becc90b893fa72996085b8b1347e990b5e741bc8a44f97c8de1fd5961e1348ef9153c1a90651c2ca8c0211817b2cbb409c6fe03edbbf653451007',
+    asset: 'b66dea122c660bd0c4693e327ad8fa4b75b867438044cdebe67409d208ccc5d08474acffc3ccc89b993e693a0b16d478767d55cf450f492c174e6212ef5eb38f',
+    nonce: 3394927100101634,
+    id: '53dd09feaa190989c8274ae5dc7fbc3d6b590a023e8d38c2d58eb92b161577b0'
+  }]
+}
 ```
 
 ## Issue bitmarks for the first time
@@ -87,5 +91,7 @@ async function issueMyTutorial() {
   ```
 
 ## Issue more than 100 bitmarks at a time
+
+
 ```javascript
 ```
