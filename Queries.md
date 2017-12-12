@@ -74,14 +74,14 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "head_id": "bitmark_001",
-      "owner": "alice",
       "asset_id": "asset_001",
-      "id": "bitmark_001",
+      "id": "tx_001",
+      "head_id": "tx_001",
       "issuer": "alice",
+      "owner": "alice",
       "head": "head",
-      "status": "confirmed",
-      "offset": 183594
+      "status": "pending",
+      "offset": 183580
     }
     ```
 
@@ -91,14 +91,14 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "head_id": "bitmark_001",
-      "owner": "alice",
       "asset_id": "asset_001",
-      "id": "bitmark_001",
+      "id": "tx_001",
+      "head_id": "tx_001",
       "issuer": "alice",
+      "owner": "alice",
       "head": "head",
       "status": "confirmed",
-      "offset": 183594
+      "offset": 183582
     }
     ```
 
@@ -108,14 +108,14 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "head_id": "bitmark_001",
-      "owner": "bob",
       "asset_id": "asset_001",
-      "id": "bitmark_001",
+      "id": "tx_001",
+      "head_id": "tx_002",
       "issuer": "alice",
-      "head": "moved",
+      "owner": "bob",
+      "head": "head",
       "status": "pending",
-      "offset": 183594
+      "offset": 183523
     }
     ```
 
@@ -123,11 +123,11 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "head_id": "bitmark_001",
-      "owner": "alice",
       "asset_id": "asset_001",
-      "id": "bitmark_001",
+      "id": "tx_001",
+      "head_id": "tx_002",
       "issuer": "alice",
+      "owner": "bob",
       "head": "head",
       "status": "confirmed",
       "offset": 183594
@@ -140,11 +140,11 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "head_id": "bitmark_001",
-      "owner": "alice",
       "asset_id": "asset_001",
-      "id": "bitmark_001",
+      "id": "tx_001",
+      "head_id": "tx_002",
       "issuer": "alice",
+      "owner": "bob",
       "head": "head",
       "status": "confirmed",
       "offset": 183594
