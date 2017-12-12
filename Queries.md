@@ -28,14 +28,12 @@ An array of bitmark records.
 - `created_at`: create time
 - `confirmed_at`: confirm time
 
-![bitmark record](https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/bitmark.png)
-
 ## Include unconfirmed bitmarks
 
 By default, unconfirmed bitmarks are not returned. To get newly issued or transferred bitmark records, set `pending` as true:
 
 ```javascript
-account.getBitmarks({
+var bitmarks = account.getBitmarks({
   pending: true
 })
 ```
@@ -60,9 +58,13 @@ An example of an unconfirmed bitmark after issuing:
 
 Because the transaction is not confirmed yet, `issued_at`, `created_at` and `confirmed_at` are all null, `block_number` is 0, and `status` is pending.
 
-To explain the meaning of bitmark record more clearly, the following examples will ignore some fields and use aliases to describe accounts and assets.
+To help you understand the meaning of a bitmark record more clearly, we'll assume Alice first issues a bitmark and then transfer it to Bob.
 
-1. a newly issued bitmark (unconfirmed)
+![bitmark record](https://raw.githubusercontent.com/bitmark-inc/bitmark-core-doc/master/bitmark.png)
+
+In the following example records, some fields are not shown for simplicity, and aliases are used to describe accounts and assets for simplicity.
+
+1. Alice issues a bitmark, and the transaction is not confirmed yet
 
   * `pending` = false
 
@@ -74,48 +76,50 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "asset_id": "asset_001",
       "id": "tx_001",
       "head_id": "tx_001",
       "issuer": "alice",
       "owner": "alice",
       "head": "head",
       "status": "pending",
-      "offset": 183580
+      "block_number": 0,
+      "offset": 2
     }
     ```
 
-2. a newly issued bitmark (confirmed)
+    A bitmark is defined as a digitally signed chain consisting of a single Issue Record
+and one or more Transfer Records. We use the ID of the first transaction, i.e. issue transaction, as the ID of an bitmark. Besides, `head_id` points to the latest transaction ID inside a bitmark, so `id` and `head_id` are both `tx_001` now.
+
+2. The issue transaction is confirmed
 
   * the bitmark record is fixed and irrelevant to `pending`
 
     ```json
     {
-      "asset_id": "asset_001",
       "id": "tx_001",
       "head_id": "tx_001",
       "issuer": "alice",
       "owner": "alice",
       "head": "head",
       "status": "confirmed",
-      "offset": 183582
+      "block_number": 13,
+      "offset": 3
     }
     ```
 
-3. a newly transferred bitmark (unconfirmed)
+3. Alice transfers the bitmark to Bob, but the transaction is not confirmed yet
 
   * `pending` = false
 
     ```json
     {
-      "asset_id": "asset_001",
       "id": "tx_001",
-      "head_id": "tx_002",
+      "head_id": "tx_001",
       "issuer": "alice",
-      "owner": "bob",
+      "owner": "alice",
       "head": "head",
-      "status": "pending",
-      "offset": 183523
+      "status": "confirmed",
+      "offset": 3
     }
     ```
 
@@ -123,30 +127,30 @@ To explain the meaning of bitmark record more clearly, the following examples wi
 
     ```json
     {
-      "asset_id": "asset_001",
       "id": "tx_001",
       "head_id": "tx_002",
       "issuer": "alice",
       "owner": "bob",
       "head": "head",
-      "status": "confirmed",
-      "offset": 183594
+      "status": "pending",
+      "offset": 5
     }
     ```
-    
-4. a newly transferred bitmark (confirmed)
+
+    The latest transaction becomes the transfer transaction, so `head_id` is changed to `tx_002`.
+
+4. The transfer transaction is confirmed
 
   * the bitmark record is fixed and irrelevant to `pending`
 
     ```json
     {
-      "asset_id": "asset_001",
       "id": "tx_001",
       "head_id": "tx_002",
       "issuer": "alice",
       "owner": "bob",
       "head": "head",
       "status": "confirmed",
-      "offset": 183594
+      "offset": 7
     }
     ```
