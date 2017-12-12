@@ -81,4 +81,7 @@ async function issueMyTutorial() {
 The quantity limit for issue function is 100. To issue more at once:
 
 ```javascript
+while (issues.length < requiredAmount) {
+   issues.push(await account.issue())
+}
 ```
