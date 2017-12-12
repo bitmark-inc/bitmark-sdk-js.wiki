@@ -154,3 +154,5 @@ and one or more Transfer Records. We use the ID of the first transaction, i.e. i
       "offset": 7
     }
     ```
+
+Last but not the least, if you observe `offset`, you'll find its value is changed when there is a state change. The offset value is useful when you have a local database storing bitmark information and want to refresh it regularly.
