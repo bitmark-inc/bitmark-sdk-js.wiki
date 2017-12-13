@@ -155,4 +155,14 @@ and one or more Transfer Records. We use the ID of the first transaction, i.e. i
     }
     ```
 
-Last but not the least, if you observe `offset`, you'll find its value is changed when there is a state change. The offset value is useful when you have a local database storing bitmark information and want to refresh it regularly.
+If you observe `offset`, you'll find its value is changed when there is a state change (a new transaction is formed, a pending transaction is confirmed). The offset value is useful when you have a local database storing bitmark information and want to refresh it regularly. For example, the current `offset` is 7,
+
+```javascript
+var bitmarks = account.getBitmarks({
+  pending: true,
+  to: 'later',
+  at: 7
+})
+``` 
+
+which be an empty list until there are new transactions.
