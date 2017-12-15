@@ -3,6 +3,7 @@
 ### Parameters
 - `asset` (required): `bitmarkSDK.Asset` or asset ID
 - `quantity` (required): the number of bitmarks to be issued
+- `retryTimes ` (optional, default=1): the maximum number of times that an issue request will be retried for failures
 
 ### Response
 An array of issuance records.
@@ -31,7 +32,8 @@ async function issueMyTutorial() {
   await asset.loadFile('./README.md', 'public');
 
   // issue 10 bitmarks for the asset
-  await account.issue(asset, 10);
+  // retry 3 times at most
+  await account.issue(asset, 10, 3);
 }
 ```
 
@@ -76,12 +78,3 @@ async function issueMyTutorial() {
     // ERROR 2002 (Asset Already Registered) will be thrown
   }
   ```
-
-## Issue more than 100 bitmarks at a time
-The quantity limit for issue function is 100. To issue more at once:
-
-```javascript
-while (issues.length < requiredAmount) {
-   issues.push(await account.issue())
-}
-```
