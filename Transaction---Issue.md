@@ -19,7 +19,7 @@
    - `nonce`: counter value that distinguishes between different issuances for the same asset value
    - `id`: bitmark ID
 
-#### _error_
+#### _error_ (optional) 
 
   - `code`: error code 
   - `message`: detailed error message
