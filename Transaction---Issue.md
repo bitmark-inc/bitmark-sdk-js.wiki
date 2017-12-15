@@ -6,16 +6,25 @@
 - `retryTimes ` (optional, default=1): the maximum number of times that an issue request will be retried for failures
 
 ### Response
-An array of issuance records.
 
-#### Object Data Members
 
-_issue_
-  - `owner`: the account number representing of the account issuing the bitmark
-  - `signature`: signed hash for the issuance record
-  - `asset`: asset ID
-  - `nonce`: counter value that distinguishes between different issuances for the same asset value
-  - `id`: bitmark ID
+
+#### _issues_
+
+  an array of _issue_ records
+
+#### _issue_
+
+   - `owner`: the account number representing of the account issuing the bitmark
+   - `signature`: signed hash for the issuance record
+   - `asset`: asset ID
+   - `nonce`: counter value that distinguishes between different issuances for the same asset value
+   - `id`: bitmark ID
+
+#### _error_
+
+  - `code`: error code 
+  - `message`: detailed error message
 
 ## Issue bitmarks for the first time
 
