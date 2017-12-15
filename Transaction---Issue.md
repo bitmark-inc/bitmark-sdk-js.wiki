@@ -9,7 +9,7 @@
 
 #### _issues_
 
-  an array of _issue_ records
+  an array of successfully issue records
 
 #### _issue_
 
@@ -19,7 +19,9 @@
    - `nonce`: counter value that distinguishes between different issuances for the same asset value
    - `id`: bitmark ID
 
-#### _error_ (optional) 
+#### _error_ 
+
+  the reason why some issues failed
 
   - `code`: error code 
   - `message`: detailed error message
