@@ -73,7 +73,7 @@ async function issueMyTutorial() {
   }
 
   try {
-    issueMyTutorial();
+    issueMoreMyTutorial();
   } catch (err) {
     // ERROR 2002 (Asset Already Registered) will be thrown
   }
