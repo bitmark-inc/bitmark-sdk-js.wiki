@@ -29,5 +29,8 @@ If you get some unexpected errors which are not mentioned in the list or the sol
 **2007 Asset File Access Denied**
 > This is a private asset with limited access. Only issuers and the current bitmark owner have the access right. Make sure the requester owns a valid bitmark.
 
+**4000 resource not found**
+> Make sure the requested resource exists.
+
 **7000 Service Failed**
 > Retry and contact Bitmark developers if the error keeps recurring.
