@@ -131,7 +131,7 @@ and one or more Transfer Records. We use the ID of the first transaction, i.e. i
       "head_id": "tx_002",
       "issuer": "alice",
       "owner": "bob",
-      "head": "head",
+      "head": "moved",
       "status": "pending",
       "offset": 5
     }
