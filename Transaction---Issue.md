@@ -7,8 +7,6 @@
 
 ### Response
 
-
-
 #### _issues_
 
   an array of _issue_ records
