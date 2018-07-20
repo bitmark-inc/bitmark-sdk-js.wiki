@@ -51,7 +51,7 @@ asset = new Asset()
           .setMetadata({'author': 'Bitmark SDK developers', 'date': '2017-11-15'});
 
 // load the asset file from specified path and assign the accessibility
-asset.loadFromFilePath('readme.txt', 'public').then(...);
+asset.loadFile('readme.txt', 'public').then(...);
 ```
 
 ## Issue bitmarks
