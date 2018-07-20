@@ -14,7 +14,7 @@
 - `created_at`: create time
 - `confirmed_at`: confirm time
 
-## `API.getBitmarks`
+## `API.getBitmark`
 
 ### Parameters
 - `asset_id` (string, optional): filters bitmarks for those issued for a specific asset.
