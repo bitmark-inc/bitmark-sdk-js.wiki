@@ -24,12 +24,12 @@ The **recovery phrase**, which consists of 24 mnemonic words, is designed for in
 
 - to seed
 ```javascript
-var seed = new Account().toSeed();
+var seed = new Account().getSeed();
 ```
 
 - to recovery phrase
 ```javascript
-var recoveryPhrase = new Account().toRecoveryPhrase();
+var recoveryPhrase = new Account().getRecoveryPhrase();
 ```
 
 ## Import an account
