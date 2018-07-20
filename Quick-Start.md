@@ -71,10 +71,17 @@ The one who issues bitmarks is called as `issuer`, also the first owner of a bit
 
 ## Transfer a bitmark
 
+Firstly we have to check if the bitmark is already transferrable.
+```javascript
+let result = await bitmarkSDK.API.getBitmark(bitmarkId, {"asset": true}, "testnet");
+if result['bitmark']['status'] === 'confirmed' {
+    // the bitmark is ready for the next transaction    
+}
+```
+
 To transfer the bitmark, specify **bitmark ID** and **receiver's account**.
 
 ```javascript
-var bitmarkId = result['bitmarks'][0]['id'];
 var accountNo = bob.getAccountNumber().toString();
 alice.transfer(bitmarkId, accountNo);
 ```
